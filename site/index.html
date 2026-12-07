@@ -124,8 +124,8 @@ footer a{color:#fff}
 <nav aria-label="Main">
   <div class="wrap">
     <a class="logo" href="#top"><span style="color:#92dab0;font-weight:400">&#8599;</span>Groupy</a>
-    <div class="links"><a href="#how">How it works</a><a href="#safe">Safety</a><a href="#pricing">Pricing</a><a href="#demo">Demo</a></div>
-    <a class="btn lampbtn" href="https://harbour-house-group-sales.onrender.com">Try the live demo</a>
+    <div class="links"><a href="#how">How it works</a><a href="#safe">Safety</a></div>
+    <a class="btn lampbtn" href="https://www.youtube.com/watch?v=5mecH4R6KMc">Watch the video</a>
   </div>
 </nav>
 
@@ -134,7 +134,7 @@ footer a{color:#fff}
     <h1>Your hotel's group sales desk, answering every RFP in minutes.</h1>
     <div>
       <p class="lede">An AI agent that quotes, negotiates within your rules and collects the deposit through Airwallex.</p>
-      <div class="ctas" style="margin-top:20px"><a class="btn lampbtn" href="https://harbour-house-group-sales.onrender.com">Try the live demo</a><a class="btn ghost" href="https://www.youtube.com/watch?v=5mecH4R6KMc">Watch the video</a></div>
+      <div class="ctas" style="margin-top:20px"><a class="btn lampbtn" href="https://www.youtube.com/watch?v=5mecH4R6KMc">Watch the video</a></div>
     </div>
   </div>
   <div class="scene" aria-hidden="true"><svg id="sc" preserveAspectRatio="xMidYMax slice" viewBox="0 0 1200 440"></svg></div>
@@ -213,32 +213,10 @@ footer a{color:#fff}
   </div>
 </section>
 
-<section class="band" id="demo">
-  <div class="wrap try">
-    <div>
-      <h2>See it close a deal in five minutes</h2>
-      <p style="margin:14px 0 22px;color:var(--muted)">Play the hotel and the buyer. No login.</p>
-      <ol class="steps">
-        <li><i>1</i><span>Send an RFP with <b>New inquiry</b>.</span></li>
-        <li><i>2</i><span>Haggle as the buyer.</span></li>
-        <li><i>3</i><span>Approve when the agent hits its limits.</span></li>
-        <li><i>4</i><span>Accept and pay with the test card.</span></li>
-        <li><i>5</i><span>Drop rooms and watch the refund.</span></li>
-      </ol>
-      <div class="test"><span>Test card <code>4035 5010 0000 0008</code></span><button class="copy" id="cp" type="button">Copy</button></div>
-    </div>
-    <div class="panel">
-      <h3 style="font-size:24px">Harbour House, a demo hotel in London</h3>
-      <p>First load can take a minute.</p>
-      <div class="ctas"><a class="btn lampbtn" href="https://harbour-house-group-sales.onrender.com">Open the live demo</a><a class="btn ghost" href="https://www.youtube.com/watch?v=5mecH4R6KMc">Watch the video</a></div>
-    </div>
-  </div>
-</section>
-
 <section class="band cta">
   <div class="wrap">
     <div><h2>Win more groups without hiring a group desk</h2><p>Built for independent and mid-size hotels.</p></div>
-    <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn dark" href="https://harbour-house-group-sales.onrender.com">Try the live demo</a><a class="btn" style="border-color:var(--teal);color:var(--teal)" href="https://www.youtube.com/watch?v=5mecH4R6KMc">Watch the video</a></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn dark" href="https://www.youtube.com/watch?v=5mecH4R6KMc">Watch the video</a></div>
   </div>
 </section>
 
@@ -278,8 +256,6 @@ for(let k=0;k<26;k++){const yy=372+rnd()*60;g+='<rect x="'+(bx+30+rnd()*(bw-60))
 g+='<g transform="translate(180 352)"><path d="M0 8h120l-14 18H12z" fill="#0e2423"/><rect x="40" y="-6" width="40" height="14" fill="#16332f"/><rect x="58" y="-50" width="3" height="46" fill="#16332f"/><path d="M61-48 98 0H61z" fill="#d3dfda" opacity=".85"/></g>';
 s.innerHTML=g;
 
-const cp=document.getElementById('cp');
-cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('4035501000000008');cp.textContent='Copied'}catch(e){cp.textContent='Select and copy'}setTimeout(()=>{cp.textContent='Copy'},1800)});
 }
 </script>
 </body>
